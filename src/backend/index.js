@@ -514,6 +514,7 @@ const DataStore = {
             language: "zh",
             timezone: "UTC",
             defaultCurrency: "CNY",
+            sortDisabledLast: true,
             jwtSecret: "",
             calendarToken: "",
             calendarSubscriptions: [],
